@@ -259,9 +259,9 @@ function Hero() {
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-8 h-px bg-primary" }),
         "Portfolio · 2026 · Bengaluru"
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "font-display font-extrabold leading-[0.85] md:leading-[0.8] tracking-tighter break-words", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(2rem,8.5vw,7.5rem)] uppercase", children: "YESHWANTH" }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(2rem,8.5vw,7.5rem)] text-outline-primary uppercase", children: "V." })
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "font-display font-extrabold leading-[0.85] md:leading-[0.8] tracking-tighter", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(1.5rem,8vw,7.5rem)] whitespace-nowrap uppercase", children: "YESHWANTH" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(1.5rem,8vw,7.5rem)] text-outline-primary uppercase", children: "V." })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-8 md:mt-10 grid md:grid-cols-12 gap-8 items-end", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "md:col-span-7", children: [

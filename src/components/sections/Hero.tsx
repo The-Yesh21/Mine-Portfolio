@@ -13,9 +13,9 @@ export function Hero() {
           Portfolio · 2026 · Bengaluru
         </div>
 
-        <h1 className="font-display font-extrabold leading-[0.85] md:leading-[0.8] tracking-tighter break-words">
-          <span className="block text-[clamp(2rem,8.5vw,7.5rem)] uppercase">YESHWANTH</span>
-          <span className="block text-[clamp(2rem,8.5vw,7.5rem)] text-outline-primary uppercase">V.</span>
+        <h1 className="font-display font-extrabold leading-[0.85] md:leading-[0.8] tracking-tighter">
+          <span className="block text-[clamp(1.5rem,8vw,7.5rem)] whitespace-nowrap uppercase">YESHWANTH</span>
+          <span className="block text-[clamp(1.5rem,8vw,7.5rem)] text-outline-primary uppercase">V.</span>
         </h1>
 
         <div className="mt-8 md:mt-10 grid md:grid-cols-12 gap-8 items-end">
