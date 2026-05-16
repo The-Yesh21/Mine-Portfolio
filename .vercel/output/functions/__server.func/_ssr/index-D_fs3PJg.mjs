@@ -259,9 +259,9 @@ function Hero() {
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "w-8 h-px bg-primary" }),
         "Portfolio · 2026 · Bengaluru"
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "font-display font-extrabold leading-[0.85] tracking-tight", children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(2.5rem,14vw,11rem)]", children: "YESHWANTH" }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(2.5rem,14vw,11rem)] text-outline-primary", children: "V." })
+      /* @__PURE__ */ jsxRuntimeExports.jsxs("h1", { className: "font-display font-extrabold leading-[0.85] md:leading-[0.8] tracking-tighter break-words", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(2rem,8.5vw,7.5rem)] uppercase", children: "YESHWANTH" }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-[clamp(2rem,8.5vw,7.5rem)] text-outline-primary uppercase", children: "V." })
       ] }),
       /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-8 md:mt-10 grid md:grid-cols-12 gap-8 items-end", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "md:col-span-7", children: [
@@ -297,13 +297,13 @@ function Hero() {
             )
           ] })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "md:col-span-5 md:text-right", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "inline-flex items-center gap-3 border border-secondary/40 bg-secondary/5 px-4 py-3 rounded-full animate-float mb-4 md:mb-0", children: [
-            /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "relative flex h-2 w-2", children: [
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "md:col-span-5 md:text-right flex flex-col md:items-end", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "inline-flex items-center gap-3 border border-secondary/40 bg-secondary/5 px-4 py-3 rounded-full animate-float mb-4 md:mb-0 w-fit", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsxs("span", { className: "relative flex h-2 w-2 shrink-0", children: [
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75 animate-ping" }),
               /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "relative inline-flex h-2 w-2 rounded-full bg-secondary" })
             ] }),
-            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-mono text-[10px] md:text-xs uppercase tracking-widest text-secondary", children: "Open to Internships & Freelance" })
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "font-mono text-[10px] md:text-xs uppercase tracking-widest text-secondary whitespace-nowrap", children: "Open to Internships & Freelance" })
           ] }),
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-8 hidden md:block font-mono text-xs text-muted-foreground space-y-1", children: [
             /* @__PURE__ */ jsxRuntimeExports.jsx("div", { children: "↳ Software Intelligence" }),

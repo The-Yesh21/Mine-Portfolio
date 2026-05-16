@@ -87,7 +87,10 @@
 
 @layer base {
   * { border-color: var(--color-border); }
-  html { scroll-behavior: smooth; }
+  html { 
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
@@ -96,6 +99,7 @@
       radial-gradient(circle at 20% 10%, oklch(0.68 0.20 40 / 0.06), transparent 40%),
       radial-gradient(circle at 80% 90%, oklch(0.55 0.22 260 / 0.05), transparent 40%);
     background-attachment: fixed;
+    overflow-x: hidden;
   }
 }
 
