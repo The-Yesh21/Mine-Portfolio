@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X, ArrowRight } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, steps } from "framer-motion";
 
 const LINKS = [
   { href: "#about", label: "About" },
@@ -39,7 +39,7 @@ export function Nav() {
             <motion.span 
               className="absolute -right-3 top-0 text-primary"
               animate={{ opacity: [1, 0, 1] }}
-              transition={{ duration: 1.5, repeat: Infinity, ease: "steps(2)" }}
+              transition={{ duration: 1.5, repeat: Infinity, ease: steps(2) }}
             >
               _
             </motion.span>
