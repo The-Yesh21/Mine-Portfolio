@@ -71,6 +71,10 @@ const millisecondsToSeconds = /* @__NO_SIDE_EFFECTS__ */ (milliseconds) => milli
 function velocityPerSecond(velocity, frameDuration) {
   return frameDuration ? velocity * (1e3 / frameDuration) : 0;
 }
+const wrap = (min, max, v) => {
+  const rangeSize = max - min;
+  return ((v - min) % rangeSize + rangeSize) % rangeSize + min;
+};
 const calcBezier = (t, a1, a2) => (((1 - 3 * a2 + 3 * a1) * t + (3 * a2 - 6 * a1)) * t + 3 * a1) * t;
 const subdivisionPrecision = 1e-7;
 const subdivisionMaxIterations = 12;
@@ -110,6 +114,9 @@ const easeInOut = /* @__PURE__ */ cubicBezier(0.42, 0, 0.58, 1);
 const isEasingArray = (ease) => {
   return Array.isArray(ease) && typeof ease[0] !== "number";
 };
+function getEasingForSegment(easing, i) {
+  return isEasingArray(easing) ? easing[wrap(0, easing.length, i)] : easing;
+}
 const isBezierDefinition = (easing) => Array.isArray(easing) && typeof easing[0] === "number";
 const easingLookup = {
   linear: noop,
@@ -140,26 +147,25 @@ const easingDefinitionToFunction = (definition) => {
 export {
   MotionGlobalConfig as M,
   SubscriptionManager as S,
-  addUniqueItem as a,
-  anticipate as b,
-  backInOut as c,
-  circInOut as d,
-  circOut as e,
-  clamp as f,
-  easeInOut as g,
-  easingDefinitionToFunction as h,
+  anticipate as a,
+  backInOut as b,
+  circInOut as c,
+  clamp as d,
+  easeInOut as e,
+  easingDefinitionToFunction as f,
+  getEasingForSegment as g,
+  isBezierDefinition as h,
   invariant as i,
-  isBezierDefinition as j,
-  isEasingArray as k,
-  isNumericalString as l,
-  isObject as m,
-  isZeroValueString as n,
-  memo as o,
-  millisecondsToSeconds as p,
-  noop as q,
-  pipe as r,
-  progress as s,
-  removeItem as t,
-  secondsToMilliseconds as u,
+  isEasingArray as j,
+  isNumericalString as k,
+  isObject as l,
+  isZeroValueString as m,
+  memo as n,
+  millisecondsToSeconds as o,
+  noop as p,
+  pipe as q,
+  progress as r,
+  removeItem as s,
+  secondsToMilliseconds as t,
   velocityPerSecond as v
 };
