@@ -4,16 +4,15 @@ import { b as createRouter, a as createRootRouteWithContext, u as useRouter, L a
 import { j as jsxRuntimeExports } from "../_libs/react.mjs";
 import "../_libs/tanstack__router-core.mjs";
 import "../_libs/tanstack__history.mjs";
-import "../_libs/cookie-es.mjs";
 import "../_libs/seroval.mjs";
+import "../_libs/cookie-es.mjs";
 import "../_libs/seroval-plugins.mjs";
-import "node:stream/web";
-import "node:stream";
 import "../_libs/react-dom.mjs";
 import "util";
 import "crypto";
 import "async_hooks";
 import "stream";
+import "node:stream";
 import "../_libs/isbot.mjs";
 const appCss = "/assets/styles-CtZ5ojXi.css";
 function NotFoundComponent() {
@@ -104,7 +103,7 @@ function RootComponent() {
   return /* @__PURE__ */ jsxRuntimeExports.jsx(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxRuntimeExports.jsx(Outlet, {}) });
 }
 const $$splitComponentImporter = () => import("./index-B9OBhkPB.mjs");
-const Route = createFileRoute("/")({
+const Route = createFileRoute()({
   component: lazyRouteComponent($$splitComponentImporter, "component"),
   head: () => ({
     meta: [{
